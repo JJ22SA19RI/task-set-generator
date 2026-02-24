@@ -41,6 +41,16 @@ Main configurable parameters:
 - `P_min`, `P_max` – allowed parallelism range
 - `Tmin`, `Tmax` – period intervals
 - `deadline_factor` – deadline multiplier (D = d × T)
-- `folder` - folder to store the generared files 
+- `folder` - folder to store the generared files
+
+## How to use
+
+The script runs on:
+- MATLAB  
+- GNU Octave  
+
+To generate task sets:
+
+```octave generate_task_set.m```
 
 
